@@ -207,3 +207,7 @@ Admin UI now passes creation and seat additions, and I removed its disposable ev
 The new regression test reproduces it: duplicate email registration returns `EVENT_CODE_TAKEN`. Event-code conflicts, including updates, already pass; I’m splitting the SQLite unique-constraint mapping by the constrained table/column, then I’ll rerun the same suite.
 
 All 17 backend tests now pass, including the newly separated duplicate-email and duplicate-event-code responses. I’m updating the reports with the browser-verified flows and placing the available raw session export plus a verbatim transcript of the visible chat messages under `prompts/`; the VS Code debug export itself contains only a session-start record, so I’ll label that limitation plainly rather than imply it’s complete.
+
+The session artifact is only a single `session_start` JSONL record, not a chat export. I’ve added that raw record and a manually assembled visible-message transcript, but I’m correcting the transcript’s assessment prompt section to preserve your original wording rather than treating a shortened version as verbatim.
+
+The core project is committed and only the transcript needed a follow-up adjustment to include the final progress messages. I’m checking that file’s ending now because the assessment history matters: I want it chronological and nonduplicated before I make the small evidence-only commit.
