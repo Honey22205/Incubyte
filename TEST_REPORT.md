@@ -1,6 +1,6 @@
 # Test Report
 
-**Recorded:** 2026-12-13  
+**Recorded:** 2026-12-13<br>
 **Runtime:** Node.js 26.7.0, npm 11.19.0
 
 ## Results
